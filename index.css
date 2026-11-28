@@ -289,12 +289,12 @@ body {
   padding: 4px 0;
 }
 
-.text.bg-blue   { background-color: var(--color-bg-blue);   }
-.text.bg-green  { background-color: var(--color-bg-green);  }
-.text.bg-orange { background-color: var(--color-bg-orange); }
-.text.bg-red    { background-color: var(--color-bg-red);    }
-.text.bg-violet { background-color: var(--color-bg-violet); }
-.text.bg-yellow { background-color: var(--color-bg-yellow); }
+.text.bg-blue   { background-color: rgb(from var(--color-bg-blue)   r g b / 0.65); }
+.text.bg-green  { background-color: rgb(from var(--color-bg-green)  r g b / 0.65); }
+.text.bg-orange { background-color: rgb(from var(--color-bg-orange) r g b / 0.65); }
+.text.bg-red    { background-color: rgb(from var(--color-bg-red)    r g b / 0.65); }
+.text.bg-violet { background-color: rgb(from var(--color-bg-violet) r g b / 0.65); }
+.text.bg-yellow { background-color: rgb(from var(--color-bg-yellow) r g b / 0.65); }
 
 /* Use the selection background color instead. */
 .item.selected > .row > .text[class*="bg-"] {

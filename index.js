@@ -1028,6 +1028,7 @@ function handlePaste(e) {
     const text = e.clipboardData.getData("text/plain");
     const lines = text.split("\n").filter(l => l.trim() !== "");
     const textEl = e.target;
+    window.getSelection().deleteFromDocument();
     const pos = getCursorPos(textEl);
     const content = textEl.textContent;
     if (lines.length <= 1) {
